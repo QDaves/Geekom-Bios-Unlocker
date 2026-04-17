@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <AssemblyName>WindowsFormsApp1</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>True</UseWindowsForms>
+    <TargetFramework>net472</TargetFramework>
+    <Prefer32Bit>True</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="WindowsFormsApp1.libs.DeepCyan.ssk" />
+    <None Remove="WindowsFormsApp1.libs.IrisSkin4.dll" />
+    <None Remove="WindowsFormsApp1.inpout32.dll" />
+    <EmbeddedResource Include="WindowsFormsApp1.libs.DeepCyan.ssk" LogicalName="WindowsFormsApp1.libs.DeepCyan.ssk" />
+    <EmbeddedResource Include="WindowsFormsApp1.libs.IrisSkin4.dll" LogicalName="WindowsFormsApp1.libs.IrisSkin4.dll" />
+    <EmbeddedResource Include="WindowsFormsApp1.inpout32.dll" LogicalName="WindowsFormsApp1.inpout32.dll" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="IrisSkin4" />
+    <Reference Include="System.Management" />
+  </ItemGroup>
+</Project>
